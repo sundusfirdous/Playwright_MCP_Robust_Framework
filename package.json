@@ -1,0 +1,25 @@
+{
+  "name": "robust-playwright-framework",
+  "version": "1.0.0",
+  "description": "Resilient, production-ready Playwright test automation framework",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "report": "npx playwright show-report",
+    "allure:generate": "allure generate reports/allure-results --clean -o reports/allure-report",
+    "allure:open": "allure open reports/allure-report"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "allure-playwright": "^3.4.1",
+    "dotenv": "^16.6.1",
+    "faker": "^5.5.3",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.0.0",
+    "@types/node": "^24.4.0"
+  }
+}
